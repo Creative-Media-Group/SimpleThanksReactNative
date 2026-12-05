@@ -1,12 +1,11 @@
 import { useAudioPlayer } from "expo-audio";
 import * as Clipboard from 'expo-clipboard';
 import * as Device from 'expo-device';
-import * as Linking from 'expo-linking';
 import { Alert, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import isDarkMode from "../components/CheckDarkMode";
 import CustomButton from "../components/CustomButton";
-import { i18n } from "../utils/mylocalisation";
+import { i18n } from "../localisation/mylocalisation";
 
 
 const platform = Device.osName?.toLowerCase();
@@ -24,13 +23,12 @@ export default function Index() {
   const text = i18n.t("text");
   const motersday = i18n.t("motersday")
   const happymotersday = i18n.t("happymotersday")
-  // const birthday = i18n.t("birthday")
+  const birthday = i18n.t("birthday")
   const happybirthday = i18n.t("happybirthday")
   const fathersday = i18n.t("fathersday")
   const happyfathersday = i18n.t("happyfathersday")
   const { width, height } = useWindowDimensions();
   const isDark = isDarkMode();
-  const URL = "https://tct123.codeberg.page/";
   const styles = StyleSheet.create({
     bg: {
       flex: 1,
@@ -71,9 +69,7 @@ export default function Index() {
   const funcfathersday = () => {
     return myalert(fathersday, happyfathersday)
   }
-  const funcwebseite = () => {
-    return Linking.openURL(URL)
-  }
+  
   const copyToClipboard = async (text: string) => {
     await Clipboard.setStringAsync(text);
   };
@@ -85,16 +81,13 @@ export default function Index() {
       </View>
       <ScrollView style={styles.bottomview} contentContainerStyle={styles.contentcontainer}>
         <View style={styles.button}>
-          <CustomButton onPress={() => playaudio()} title={happybirthday} onLongPress={() => { }} />
+          <CustomButton onPress={() => playaudio()} title={happybirthday} onLongPress={() => { copyToClipboard(happybirthday)}} />
         </View>
         <View style={styles.button}>
           <CustomButton onPress={() => funcmothersday()} title="Happy Mothersday" onLongPress={() => { }} />
         </View>
         <View style={styles.button}>
           <CustomButton onPress={() => funcfathersday()} title="Happy Fathersday" onLongPress={() => { }} />
-        </View>
-        <View style={styles.button}>
-          <CustomButton onPress={() => funcwebseite()} title="Website" onLongPress={() => { copyToClipboard(URL) }} />
         </View>
       </ScrollView>
     </SafeAreaView>
