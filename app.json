@@ -29,7 +29,8 @@
     },
     "web": {
       "output": "server",
-      "favicon": "./assets/images/favicon.png"},
+      "favicon": "./assets/images/favicon.png"
+    },
     "plugins": [
       "expo-router",
       [
@@ -42,7 +43,16 @@
         }
       ],
       "expo-web-browser",
-      "expo-localization",
+      [
+        "expo-localization",
+        {
+          "supportsRTL": true,
+          "forcesRTL": false,
+          "supportedLocales": [
+            "en"
+          ]
+        }
+      ],
       "expo-audio",
       "expo-font",
       "expo-asset",
