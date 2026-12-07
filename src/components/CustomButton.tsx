@@ -8,8 +8,7 @@ interface CustomButtonProps {
     containerStyles?: string;
     mymarginHorizontal?: number
 }
-const CustomButton = ({ onPress, title, textStyles = "", mymarginHorizontal = 20, onLongPress }: CustomButtonProps) => {
-    console.log(textStyles)
+const CustomButton = ({ onPress, title, mymarginHorizontal = 20, onLongPress }: CustomButtonProps) => {
     const styles = StyleSheet.create({
         touchableopacity: { backgroundColor: 'red', borderRadius: 16, minHeight: 62, justifyContent: 'center', alignItems: 'center' },
         text: {
