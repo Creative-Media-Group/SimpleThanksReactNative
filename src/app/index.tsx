@@ -62,7 +62,7 @@ export default function Index() {
   const funcfathersday = () => {
     return myalert(fathersday, happyfathersday)
   }
-  
+
   const copyToClipboard = async (text: string) => {
     await Clipboard.setStringAsync(text);
   };
@@ -74,7 +74,7 @@ export default function Index() {
       </View>
       <ScrollView style={styles.bottomview} contentContainerStyle={styles.contentcontainer}>
         <View style={styles.button}>
-          <CustomButton onPress={() => playaudio()} title={happybirthday} onLongPress={() => { copyToClipboard(happybirthday)}} />
+          <CustomButton onPress={() => playaudio()} title={happybirthday} onLongPress={() => { copyToClipboard(happybirthday) }} />
         </View>
         <View style={styles.button}>
           <CustomButton onPress={() => funcmothersday()} title={happymotersday} onLongPress={() => { }} />
