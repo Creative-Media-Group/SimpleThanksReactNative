@@ -1,13 +1,13 @@
 {
-    "title": "Simple Thanks",
+    "title": "Einfaches Danke",
     "text": "Thanks ...",
-    "about": "About",
-    "motersday": "Mothersday",
-    "happymotersday": "Happy Mothersday",
-    "birthday": "Birthday",
+    "about": "Über",
+    "motersday": "Muttertag",
+    "happymotersday": "Fröhlicher Muttertag",
+    "birthday": "Geburtstag",
     "happybirthday": "Happy Birthday",
     "fathersday": "Fathersday",
     "happyfathersday": "Happy Fathersday",
     "website": "Website",
-    "function": "Function is under construction"
+    "function_text": "Function is under construction"
 }

@@ -5,7 +5,7 @@ import { Alert, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "
 import { SafeAreaView } from "react-native-safe-area-context";
 import isDarkMode from "../components/CheckDarkMode";
 import CustomButton from "../components/CustomButton";
-import { i18n } from "../localisation/mylocalisation";
+import { fathersday, happybirthday, happyfathersday, happymotersday, motersday, text } from "../localisation/text";
 
 
 const platform = Device.osName?.toLowerCase();
@@ -20,13 +20,6 @@ function myalert(title: string, message: string) {
 const audiosrc = require("../../assets/sounds/happy-birthday-whistled.wav")
 
 export default function Index() {
-  const text = i18n.t("text");
-  const motersday = i18n.t("motersday")
-  const happymotersday = i18n.t("happymotersday")
-  const birthday = i18n.t("birthday")
-  const happybirthday = i18n.t("happybirthday")
-  const fathersday = i18n.t("fathersday")
-  const happyfathersday = i18n.t("happyfathersday")
   const { width, height } = useWindowDimensions();
   const isDark = isDarkMode();
   const styles = StyleSheet.create({
@@ -84,10 +77,10 @@ export default function Index() {
           <CustomButton onPress={() => playaudio()} title={happybirthday} onLongPress={() => { copyToClipboard(happybirthday)}} />
         </View>
         <View style={styles.button}>
-          <CustomButton onPress={() => funcmothersday()} title="Happy Mothersday" onLongPress={() => { }} />
+          <CustomButton onPress={() => funcmothersday()} title={happymotersday} onLongPress={() => { }} />
         </View>
         <View style={styles.button}>
-          <CustomButton onPress={() => funcfathersday()} title="Happy Fathersday" onLongPress={() => { }} />
+          <CustomButton onPress={() => funcfathersday()} title={happyfathersday} onLongPress={() => { }} />
         </View>
       </ScrollView>
     </SafeAreaView>
