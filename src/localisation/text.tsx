@@ -1,5 +1,6 @@
 import { i18n } from "./mylocalisation";
 
+export const headerbar_home_title = i18n.t("headerbar_home_title")
 export const title = i18n.t("title");
 export const text = i18n.t("text")
 export const about = i18n.t("about")

@@ -10,7 +10,7 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
       <NativeTabs blurEffect="systemDefault">
-        <NativeTabs.Trigger name="index">
+        <NativeTabs.Trigger name="home">
           <Label>{title}</Label>
           <Icon sf="house.fill" md="home" />
         </NativeTabs.Trigger>
